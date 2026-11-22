@@ -58,31 +58,73 @@ Ethnian can combine two letters to represent a single phoneme or sound. These co
 
 ---
 
-## Vowel Extension
+## Vowel System
 
-Ethnian is designed to represent a wide range of vowel sounds while keeping its basic vowel inventory compact. This is done by assigning a separate letter to every possible vowel; Ethnian extends its five primary vowel letters through the use of Ethnian Vowel Diacritics.
+Ethnian uses a system of vowel modifiers to represent a wide range of vowel sounds while keeping its basic vowel inventory compact.
 
-These diacritics modify the pronunciation of a base vowel according to its height, rounding, and backness. This allows a relatively small number of symbols to represent a much larger range of vowel qualities while maintaining a consistent relationship between written forms and pronunciation.
+Rather than relying on conventional diacritics placed above or below letters, Ethnian constructs vowels by combining base vowel letters with additional modifier characters. These characters specify the vowel's position and height, allowing a large inventory of vowel sounds to be represented through consistent combinations.
 
-The primary Ethnian vowel letters are **Ʌ**, **Є**, **I**, **O**, and **U**, representing /a/, /e/, /i/, /o/, and /u/ respectively. Additional vowels are produced through diacritics and, where necessary, vowel digraphs.
+The primary vowel letters remain **Ʌ**, **Є**, **I**, **O**, and **U**. However, their pronunciation is determined by their complete written combination rather than by the base letter alone.
 
-### Vowel Diacritics
+### Vowel Modifiers
 
-* **◌̷ (Height):** Changes the height of a vowel by one step. Depending on the base vowel and its assigned mapping, the vowel may be raised or lowered to represent a neighbouring vowel quality.
-* * **◌̸ (Position):** Changes the frontness or backness of the vowel.
-* **◌̵ (Rounding):** Reverses the rounding of the vowel, producing its rounded or unrounded counterpart where applicable.
+Ethnian uses two types of vowel modifiers:
+
+**1. Position Modifiers**
+
+Position modifiers determine the horizontal position of a vowel within the mouth.
+
+| Modifier | Position |
+| :---: | :--- |
+| Ь | Front |
+| Ҍ | Central |
+| Ъ | Back |
+
+These modifiers are written immediately after the base vowel letter.
+
+**2. Height Modifier**
+
+The character **Ꙏ** modifies the height of a vowel.
+
+It is placed after the position modifier and can be repeated to represent different vowel heights. The number of occurrences determines the vowel represented, as shown in the complete vowel chart.
+
+Unlike conventional diacritics, these modifiers are written sequentially along the normal writing line. They are not placed above or below the base vowel.
+
+### Vowel Construction
+
+An Ethnian vowel generally follows this structure:
+
+**Base Vowel + Position Modifier + Height Modifier(s)**
+
+For example:
+
+| Ethnian | IPA | Vowel |
+| :--- | :---: | :--- |
+| IЬ | /i/ | Close front unrounded |
+| IЬꙎ | /ɪ/ | Near-close front unrounded |
+| ЄЬ | /e/ | Close-mid front unrounded |
+| ЄЬꙎꙎ | /ɛ/ | Open-mid front unrounded |
+| ɅЬ | /a/ | Open front unrounded |
+
+The base vowel used determines the appropriate vowel series, while the modifiers specify its position and height.
 
 ### Chart of the Complete Ethnian Vowel Inventory
 
+The following chart displays the complete Ethnian vowel inventory, including both rounded and unrounded vowels.
+
 | Height | Front | Central | Back |
 | :--- | :--- | :--- | :--- |
-| **Close** | I /i/ · I̵ /y/ | I̸ /ɨ/ · U̸ /ʉ/ | U̵ /ɯ/ · U /u/ |
-| **Near-close** | I̷ /ɪ/ · I̷̵ /ʏ/ | — | U̷ /ʊ/ |
-| **Close-mid** | Є /e/ · Є̵ /ø/ | Є̸ /ɘ/ · O̸ /ɵ/ | O̵ /ɤ/ · O /o/ |
-| **Mid** | — | ЄO /ə/ | — |
-| **Open-mid** | Є̷ /ɛ/ · Є̵̷ /œ/ | Є̷̸ /ɜ/ · O̷̸ /ɞ/ | O̷̵ /ʌ/ · O̷ /ɔ/ |
-| **Near-open** | Ʌ̷ /æ/ | Ʌ̷̸ /ɐ/ | — |
-| **Open** | Ʌ /a/ · Ʌ̵ /ɶ/ | — | Ʌ̸ /ɑ/ · Ʌ̸̵ /ɒ/ |
+| **Close** | IЬ /i/ · UЬ /y/ | IҌ /ɨ/ · UҌ /ʉ/ | IЪ /ɯ/ · UЪ /u/ |
+| **Near-close** | IЬꙎ /ɪ/ · UЬꙎ /ʏ/ | IҌꙎ /ɨ̞/ · UҌꙎ /ʉ̞/ | IЪꙎ /ɯ̞/ · UЪꙎ /u̞/ |
+| **Close-mid** | ЄЬ /e/ · OЬ /ø/ | ЄҌ /ɘ/ · OҌ /ɵ/ | ЄЪ /ɤ/ · OЪ /o/ |
+| **Mid** | ЄЬꙎ /e̞/ · OЬꙎ /ø̞/ | ЄҌꙎ /ə/ · OҌꙎ /ɵ̞/ | ЄЪꙎ /ɤ̞/ · OЪꙎ /o̞/ |
+| **Open-mid** | ЄЬꙎꙎ /ɛ/ · OЬꙎꙎ /œ/ | ЄҌꙎꙎ /ɜ/ · OҌꙎꙎ /ɞ/ | ЄЪꙎꙎ /ʌ/ · OЪꙎꙎ /ɔ/ |
+| **Near-open** | ɅЬꙎ /æ/ · OЬꙎꙎꙎ /ɶ̝/ | ɅҌꙎ /ɐ/ · OҌꙎꙎꙎ /ɞ̞/ | ɅЪꙎ /ɑ̝/ · OЪꙎꙎꙎ /ɒ̝/ |
+| **Open** | ɅЬ /a/ · OЬꙎꙎꙎꙎ /ɶ/ | ɅҌ /ä/ · OҌꙎꙎꙎꙎ /ɒ̈/ | ɅЪ /ɑ/ · OЪꙎꙎꙎꙎ /ɒ/ |
+
+The first representation in each pair is unrounded, while the second is rounded.
+
+This system replaces the previous vowel diacritic system and provides an alternative way of representing vowel height, position, and rounding through sequential character combinations.
 
 ---
 
