@@ -64,7 +64,7 @@ Ethnian uses a system of vowel modifiers to represent a wide range of vowel soun
 
 Rather than relying on conventional diacritics placed above or below letters, Ethnian constructs vowels by combining base vowel letters with additional modifier characters. These characters specify the vowel's position and height, allowing a large inventory of vowel sounds to be represented through consistent combinations.
 
-The primary vowel letters remain **Ʌ**, **Є**, **I**, **O**, and **U**. However, their pronunciation is determined by their complete written combination rather than by the base letter alone.
+The primary vowel letters remain **Ʌ**, **Є**, **I**, **O**, and **U**. In everyday writing, the five primary vowel letters are normally written without modifiers. Additional modifiers are optional and are used when greater phonetic precision or clarification of pronunciation is required.
 
 ### Vowel Modifiers
 
@@ -125,6 +125,28 @@ The following chart displays the complete Ethnian vowel inventory, including bot
 The first representation in each pair is unrounded, while the second is rounded.
 
 This system replaces the previous vowel diacritic system and provides an alternative way of representing vowel height, position, and rounding through sequential character combinations.
+
+### Everyday and Formal Vowel Writing
+
+Ethnian distinguishes between everyday vowel writing and precision vowel writing.
+
+**Everyday Vowel Writing**
+
+In normal writing, Ethnian primarily uses its five core vowel letters: **Ʌ, Є, I, O, and U**. These letters represent their standard vowel values, and additional modifiers are generally omitted.
+
+This keeps everyday Ethnian writing simple, compact, and easy to read. Writers are not normally expected to specify every detail of a vowel's pronunciation.
+
+**Precision Vowel Writing**
+
+Vowel modifiers may be included when additional phonetic precision is necessary. This is particularly useful in formal linguistic documents, dictionaries, educational materials, pronunciation guides, and situations where distinguishing between similar vowel sounds is important.
+
+Position and height modifiers can be combined to specify the exact vowel quality represented.
+
+**Use of Modifiers**
+
+Modifiers are optional rather than mandatory. Their omission does not mean that a vowel lacks a specific height, position, or rounding; these details are simply left implicit when they are not necessary.
+
+The complete Ethnian vowel chart represents the expanded range of vowel sounds available through the modifier system. It is intended as a reference for precise pronunciation rather than a requirement for everyday writing.
 
 ---
 
