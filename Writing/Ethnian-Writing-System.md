@@ -1,10 +1,10 @@
-# The Ethnian Alphabet
+# The Ethnian Writing System
 
 ## Overview
 
-The Ethnian Alphabet, commonly referred to simply as Ethnian, is the alphabet used to represent languages for Ethnian readers. The Ethnian Alphabet is designed to represent pronunciation consistently across languages, with phonetics generally taking priority over conventional spelling. When a language is written in Ethnian, words are normally transcribed according to their International Phonetic Alphabet (IPA) pronunciation rather than their original orthography. This allows pronunciation to remain relatively consistent regardless of the source language.
+The Ethnian Writing System, often called the Ethnian alphabet or simply Ethnian, is the writing system used to represent languages for Ethnian readers. It is designed to represent pronunciation consistently across languages, with phonetics generally taking priority over conventional spelling. When a language is written in Ethnian, words are normally transcribed according to their International Phonetic Alphabet (IPA) pronunciation rather than their original orthography. This allows pronunciation to remain relatively consistent regardless of the source language.
 
-The Ethnian Alphabet is an evolving writing system and has had major changes since 2018. Its rules and inventory may be revised as the system develops.
+Ethnian is an evolving writing system and has had major changes since 2018. Its rules and inventory may be revised as the system develops.
 
 ### The Ethnian Alphabet (with Latin Approximations)
 
