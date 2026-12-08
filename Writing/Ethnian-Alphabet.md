@@ -183,8 +183,32 @@ Ethnian is primarily written left to right, horizontally. Letters and digraphs a
 ### Vertical Writing
 Ethnian may also be written vertically from top to bottom. When multiple columns are required, subsequent columns begin to the left of the preceding column, following the general structure of traditional East Asian vertical writing.
 
+
 ---
 
 ## Capitalization and Case
 
 Ethnian has no distinction between uppercase and lowercase letters. All letters are written using their standard forms regardless of their position in a word or sentence.
+
+---
+
+## Punctuation
+
+Ethnian uses punctuation to organize written language, indicate pauses, and distinguish quoted speech from surrounding text. The punctuation system stays simple and consistent across languages, with no distinction between uppercase and lowercase punctuation marks.
+
+| Latin | Ethnian | Type | Function |
+| :--- | :--- | :--- | :--- |
+| Full stop (`.`) | `.` | Punctuation | Ends a declarative sentence or statement. |
+| Comma (`,`) | `,` | Punctuation | Indicates a short pause or separates items in a list. |
+| Single Quotation Marks (`‘ ’`)<br>Double Quotation Marks (`“ ”`)<br>Straight Double Quotation Marks (`" "`)<br>Straight Single Quotation Marks (`' '`) | `' '` | Punctuation | Enclose direct speech, quotations, or cited text. |
+
+### Spacing Rules
+
+- **Before sentence and pause marks:** Do not place a space before a full stop (`.`) or comma (`,`).
+- **After sentence and pause marks:** Place one space after a full stop or comma when the sentence or list continues.
+- **Around quotations:** Place `' '` directly before and after quoted text without extra spaces inside the quotation marks.
+
+### Example Usage
+
+- **List and sentence:** `IЬ, ЄЬ, ɅЬ.`
+- **Quoted speech:** `'IЬ, ЄЬ.'`
